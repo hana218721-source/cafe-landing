@@ -3,7 +3,7 @@
 사진·메뉴·매장 소개가 있는 카페 랜딩페이지입니다. HTML과 CSS만으로 만들어 빌드 과정이 필요 없습니다.
 
 ## 배포 주소
-https://hana218721-source.github.io/cafe-landing/
+https://hana218721-source.github.io/ongi-coffee/
 
 GitHub Pages로 배포되며, `main` 브랜치에 push하면 자동으로 반영됩니다.
 
